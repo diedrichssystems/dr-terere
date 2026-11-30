@@ -1,0 +1,513 @@
+{
+ "cats": [
+  {
+   "id": "canetas",
+   "nome": "Canetas",
+   "total": 5
+  },
+  {
+   "id": "facas",
+   "nome": "Facas e canivetes",
+   "total": 4
+  },
+  {
+   "id": "garrafas",
+   "nome": "Garrafas e squeezes",
+   "total": 4
+  },
+  {
+   "id": "copos",
+   "nome": "Copos térmicos",
+   "total": 2
+  },
+  {
+   "id": "cadernetas",
+   "nome": "Cadernetas e agendas",
+   "total": 4
+  },
+  {
+   "id": "kits",
+   "nome": "Kits corporativos",
+   "total": 4
+  },
+  {
+   "id": "chaveiros",
+   "nome": "Chaveiros",
+   "total": 2
+  },
+  {
+   "id": "couro",
+   "nome": "Couro e celular",
+   "total": 1
+  },
+  {
+   "id": "adesivos",
+   "nome": "Adesivos e acrílicos",
+   "total": 2
+  },
+  {
+   "id": "isqueiros",
+   "nome": "Isqueiros",
+   "total": 1
+  },
+  {
+   "id": "termicas",
+   "nome": "Garrafas térmicas",
+   "total": 7
+  },
+  {
+   "id": "ervas",
+   "nome": "Ervas",
+   "total": 8
+  },
+  {
+   "id": "bombas",
+   "nome": "Bombas",
+   "total": 5
+  },
+  {
+   "id": "copos-terere",
+   "nome": "Copos e guampas",
+   "total": 6
+  },
+  {
+   "id": "capas",
+   "nome": "Capas de couro",
+   "total": 4
+  },
+  {
+   "id": "pecas",
+   "nome": "Peças e acessórios",
+   "total": 2
+  }
+ ],
+ "itens": [
+  {
+   "id": "caneta-metal",
+   "cat": "canetas",
+   "nome": "Caneta de metal",
+   "desc": "Caneta esferográfica de metal em várias cores, com gravação fina no corpo.",
+   "destaque": true
+  },
+  {
+   "id": "caneta-estojo",
+   "cat": "canetas",
+   "nome": "Caneta executiva com estojo",
+   "desc": "Caneta executiva em estojo de apresentação, ideal para presente corporativo.",
+   "destaque": false
+  },
+  {
+   "id": "caneta-touch",
+   "cat": "canetas",
+   "nome": "Caneta com ponta touch",
+   "desc": "Caneta preta com ponta para tela de celular e gravação em destaque.",
+   "destaque": false
+  },
+  {
+   "id": "caneta-dourada",
+   "cat": "canetas",
+   "nome": "Caneta dourada",
+   "desc": "Acabamento dourado com a sua marca gravada.",
+   "destaque": false
+  },
+  {
+   "id": "canetas-lote",
+   "cat": "canetas",
+   "nome": "Canetas em quantidade",
+   "desc": "Lotes grandes para eventos e empresas, todas com a mesma gravação.",
+   "destaque": false
+  },
+  {
+   "id": "faca-olho-tigre",
+   "cat": "facas",
+   "nome": "Faca Olho de Tigre",
+   "desc": "Lâmina forjada e cabo de madeira, com a logo gravada na lâmina.",
+   "destaque": true
+  },
+  {
+   "id": "kit-churrasco",
+   "cat": "facas",
+   "nome": "Kit churrasco em caixa",
+   "desc": "Facas, garfo e tábua em caixa, com gravação na lâmina e na madeira.",
+   "destaque": true
+  },
+  {
+   "id": "faca-mao",
+   "cat": "facas",
+   "nome": "Faca artesanal",
+   "desc": "Peça de presente que marca presença, com gravação personalizada.",
+   "destaque": false
+  },
+  {
+   "id": "canivete",
+   "cat": "facas",
+   "nome": "Canivete",
+   "desc": "Canivete com cabo em madeira e gravação, avulso ou em kit.",
+   "destaque": false
+  },
+  {
+   "id": "squeeze-inox",
+   "cat": "garrafas",
+   "nome": "Garrafa térmica squeeze",
+   "desc": "Garrafa de inox com alça, em várias cores, com a marca gravada.",
+   "destaque": true
+  },
+  {
+   "id": "garrafa-1l",
+   "cat": "garrafas",
+   "nome": "Garrafa de 1 litro",
+   "desc": "Garrafa térmica com tampa de rosca e gravação em todo o contorno.",
+   "destaque": false
+  },
+  {
+   "id": "garrafa-laranja",
+   "cat": "garrafas",
+   "nome": "Garrafa colorida",
+   "desc": "Garrafas em cores vivas para combinar com a identidade da empresa.",
+   "destaque": false
+  },
+  {
+   "id": "kit-garrafas",
+   "cat": "garrafas",
+   "nome": "Linha completa de garrafas",
+   "desc": "Garrafas, copos e canecas de uma mesma marca, gravados juntos.",
+   "destaque": false
+  },
+  {
+   "id": "copo-360",
+   "cat": "copos",
+   "nome": "Copo térmico 360 ml",
+   "desc": "Copo com tampa, em várias cores, com a logo gravada no inox.",
+   "destaque": true
+  },
+  {
+   "id": "copos-brancos",
+   "cat": "copos",
+   "nome": "Copos térmicos com tampa",
+   "desc": "Copos térmicos brancos e coloridos, com gravação em destaque.",
+   "destaque": false
+  },
+  {
+   "id": "caderneta-couro",
+   "cat": "cadernetas",
+   "nome": "Caderneta em couro sintético",
+   "desc": "Capa com logo ou nome gravado, com porta-caneta.",
+   "destaque": true
+  },
+  {
+   "id": "caderneta-marquise",
+   "cat": "cadernetas",
+   "nome": "Caderneta com caneta",
+   "desc": "Conjunto de caderneta e caneta com a mesma gravação.",
+   "destaque": false
+  },
+  {
+   "id": "caderneta-arte",
+   "cat": "cadernetas",
+   "nome": "Caderneta com desenho",
+   "desc": "Gravação de desenho, brasão ou imagem religiosa na capa.",
+   "destaque": false
+  },
+  {
+   "id": "caderneta-nome",
+   "cat": "cadernetas",
+   "nome": "Cadernetas com nome",
+   "desc": "Cada peça com o nome de quem vai receber.",
+   "destaque": false
+  },
+  {
+   "id": "kit-executivo",
+   "cat": "kits",
+   "nome": "Kit executivo",
+   "desc": "Caderneta, caneta, chaveiro e pen drive em caixa.",
+   "destaque": true
+  },
+  {
+   "id": "kit-caixa",
+   "cat": "kits",
+   "nome": "Kit em caixa de madeira",
+   "desc": "Caderneta, caneta e chaveiro em caixa com a marca.",
+   "destaque": false
+  },
+  {
+   "id": "kit-verde",
+   "cat": "kits",
+   "nome": "Kit caderneta e caneta",
+   "desc": "Caixa de presente com caderneta, caneta e pen drive.",
+   "destaque": false
+  },
+  {
+   "id": "kit-datas",
+   "cat": "kits",
+   "nome": "Kits para datas especiais",
+   "desc": "Lembranças para Dia do Professor, Dia do Médico e fim de ano.",
+   "destaque": false
+  },
+  {
+   "id": "chaveiro-abridor",
+   "cat": "chaveiros",
+   "nome": "Chaveiro abridor premium",
+   "desc": "Abridor de garrafa, mosquetão e detalhe em couro, em caixa individual.",
+   "destaque": true
+  },
+  {
+   "id": "chaveiro-mao",
+   "cat": "chaveiros",
+   "nome": "Chaveiro com gravação",
+   "desc": "Peça de metal com a logo gravada nos dois lados.",
+   "destaque": false
+  },
+  {
+   "id": "capa-celular",
+   "cat": "couro",
+   "nome": "Capa de celular em couro",
+   "desc": "Capa com gravação a laser e caderneta combinando.",
+   "destaque": true
+  },
+  {
+   "id": "adesivos",
+   "cat": "adesivos",
+   "nome": "Adesivos e emblemas",
+   "desc": "Adesivos e emblemas recortados com a sua arte.",
+   "destaque": true
+  },
+  {
+   "id": "emblema-acrilico",
+   "cat": "adesivos",
+   "nome": "Emblema em acrílico",
+   "desc": "Peças pequenas em acrílico recortadas e gravadas a laser.",
+   "destaque": false
+  },
+  {
+   "id": "isqueiro",
+   "cat": "isqueiros",
+   "nome": "Isqueiro clássico",
+   "desc": "Isqueiro de metal com a sua logo gravada.",
+   "destaque": true
+  },
+  {
+   "id": "termica-agro",
+   "cat": "termicas",
+   "nome": "Garrafa térmica personalizada",
+   "desc": "Garrafa de pressão de inox com logo, nome ou desenho.",
+   "destaque": true
+  },
+  {
+   "id": "termica-cowboy",
+   "cat": "termicas",
+   "nome": "Garrafa com desenho",
+   "desc": "Gravação de desenhos grandes, como peão, boi e brasões.",
+   "destaque": false
+  },
+  {
+   "id": "termica-nome",
+   "cat": "termicas",
+   "nome": "Garrafa com nome",
+   "desc": "Garrafa e copo com o nome do dono.",
+   "destaque": false
+  },
+  {
+   "id": "termica-boi",
+   "cat": "termicas",
+   "nome": "Garrafa do agro",
+   "desc": "Desenho de boi e nome da fazenda gravados no inox.",
+   "destaque": false
+  },
+  {
+   "id": "termicas-trio",
+   "cat": "termicas",
+   "nome": "Garrafas térmicas 2,5 L, 3 L e 4 L",
+   "desc": "Inox de pressão nos três tamanhos mais usados no tereré.",
+   "destaque": true
+  },
+  {
+   "id": "termicas-pretas",
+   "cat": "termicas",
+   "nome": "Garrafas térmicas pretas",
+   "desc": "Linha preta com alça, em vários tamanhos.",
+   "destaque": false
+  },
+  {
+   "id": "termica-inox",
+   "cat": "termicas",
+   "nome": "Garrafa térmica de inox 3 L",
+   "desc": "Mantém a água gelada por horas, ideal para a roda.",
+   "destaque": false
+  },
+  {
+   "id": "erva-trots-sabores",
+   "cat": "ervas",
+   "nome": "Trot's Menta Stronger",
+   "desc": "Erva-mate para tereré com menta forte.",
+   "destaque": true
+  },
+  {
+   "id": "erva-pura-folha",
+   "cat": "ervas",
+   "nome": "Trot's Pura Folha",
+   "desc": "Erva-mate pura folha, sabor tradicional.",
+   "destaque": false
+  },
+  {
+   "id": "erva-burrito",
+   "cat": "ervas",
+   "nome": "Trot's Burrito",
+   "desc": "Erva-mate com burrito, para quem gosta de um sabor diferente.",
+   "destaque": false
+  },
+  {
+   "id": "erva-made-in-mud",
+   "cat": "ervas",
+   "nome": "Made in Mud menta e boldo",
+   "desc": "Erva premium com menta e boldo.",
+   "destaque": false
+  },
+  {
+   "id": "erva-trots-trio",
+   "cat": "ervas",
+   "nome": "Trot's hortelã, boldo e menta",
+   "desc": "Os sabores mais pedidos lado a lado.",
+   "destaque": true
+  },
+  {
+   "id": "erva-constancia",
+   "cat": "ervas",
+   "nome": "Constância Menta Extra Forte",
+   "desc": "Erva-mate com menta extra forte.",
+   "destaque": false
+  },
+  {
+   "id": "erva-black",
+   "cat": "ervas",
+   "nome": "Black erva gourmet",
+   "desc": "Erva selecionada em embalagem de 500 g.",
+   "destaque": false
+  },
+  {
+   "id": "erva-verde",
+   "cat": "ervas",
+   "nome": "Erva fresquinha",
+   "desc": "Erva verde e moída na medida para o tereré.",
+   "destaque": false
+  },
+  {
+   "id": "bombas-inox",
+   "cat": "bombas",
+   "nome": "Bombas de inox",
+   "desc": "Vários modelos e tamanhos, lisas ou com gravação.",
+   "destaque": true
+  },
+  {
+   "id": "bombas-gravadas",
+   "cat": "bombas",
+   "nome": "Bombas com gravação",
+   "desc": "Nome, logo ou desenho gravado na bomba.",
+   "destaque": false
+  },
+  {
+   "id": "bombas-pretas",
+   "cat": "bombas",
+   "nome": "Bombas escurecidas",
+   "desc": "Acabamento escuro com detalhes em inox.",
+   "destaque": false
+  },
+  {
+   "id": "bombas-cobre",
+   "cat": "bombas",
+   "nome": "Bombas acobreadas",
+   "desc": "Acabamento acobreado para destacar na roda.",
+   "destaque": false
+  },
+  {
+   "id": "bomba-escova",
+   "cat": "bombas",
+   "nome": "Bombas com escova de limpeza",
+   "desc": "Bombas e escovinhas para manter tudo limpo.",
+   "destaque": false
+  },
+  {
+   "id": "copos-inox",
+   "cat": "copos-terere",
+   "nome": "Copos de inox",
+   "desc": "Copos para tereré em vários formatos e tamanhos.",
+   "destaque": true
+  },
+  {
+   "id": "copos-madeira",
+   "cat": "copos-terere",
+   "nome": "Copos de inox lisos",
+   "desc": "Inox polido, fácil de limpar e durável.",
+   "destaque": false
+  },
+  {
+   "id": "copo-quadrado",
+   "cat": "copos-terere",
+   "nome": "Copo quadrado",
+   "desc": "Formato quadrado, com ou sem gravação.",
+   "destaque": false
+  },
+  {
+   "id": "guampas-chifre",
+   "cat": "copos-terere",
+   "nome": "Guampas de chifre",
+   "desc": "Guampas de chifre natural, cada uma única.",
+   "destaque": true
+  },
+  {
+   "id": "guampa",
+   "cat": "copos-terere",
+   "nome": "Guampa com base",
+   "desc": "Guampa de chifre com base e bomba.",
+   "destaque": false
+  },
+  {
+   "id": "cuia",
+   "cat": "copos-terere",
+   "nome": "Cuia decorada",
+   "desc": "Cuia pintada com bomba dourada.",
+   "destaque": false
+  },
+  {
+   "id": "capa-colorado",
+   "cat": "capas",
+   "nome": "Capa de couro com alça",
+   "desc": "Couro legítimo com alça, porta-copo e logo.",
+   "destaque": true
+  },
+  {
+   "id": "capa-pisom",
+   "cat": "capas",
+   "nome": "Capa de couro personalizada",
+   "desc": "Capa com a marca da empresa ou da fazenda.",
+   "destaque": false
+  },
+  {
+   "id": "capa-vermelha",
+   "cat": "capas",
+   "nome": "Capa de couro trabalhada",
+   "desc": "Couro trabalhado à mão com porta-copo.",
+   "destaque": false
+  },
+  {
+   "id": "capa-royal",
+   "cat": "capas",
+   "nome": "Garrafa encourada",
+   "desc": "Garrafa de inox revestida em couro legítimo.",
+   "destaque": false
+  },
+  {
+   "id": "pecas",
+   "cat": "pecas",
+   "nome": "Peças de reposição",
+   "desc": "Tampa, fundo e alça para a sua garrafa voltar a funcionar.",
+   "destaque": true
+  },
+  {
+   "id": "porta-bomba",
+   "cat": "pecas",
+   "nome": "Suporte de copo e bomba",
+   "desc": "Suporte de inox para o copo e a bomba na mesa.",
+   "destaque": false
+  }
+ ]
+}

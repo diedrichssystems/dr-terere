@@ -1,0 +1,60 @@
+[
+ {
+  "id": "caltins",
+  "nome": "Caltins",
+  "r": 5.058
+ },
+ {
+  "id": "massariol",
+  "nome": "Massariol Treinamentos",
+  "r": 1.792
+ },
+ {
+  "id": "marquise",
+  "nome": "Marquise Empreendimentos",
+  "r": 1.675
+ },
+ {
+  "id": "sa-graos",
+  "nome": "Sá Grãos"
+ },
+ {
+  "id": "agrotech",
+  "nome": "Irmãos AgroTech",
+  "r": 1.183
+ },
+ {
+  "id": "pulveriza-br",
+  "nome": "Pulveriza BR",
+  "r": 4.111
+ },
+ {
+  "id": "dal-cotone",
+  "nome": "Dal Cotone",
+  "r": 7.881
+ },
+ {
+  "id": "valtra",
+  "nome": "Valtra",
+  "r": 4.348
+ },
+ {
+  "id": "limacell",
+  "nome": "Limacell",
+  "r": 2.167
+ },
+ {
+  "id": "eduardo",
+  "nome": "Eduardo Projetos",
+  "r": 2.992
+ },
+ {
+  "id": "amazonia",
+  "nome": "Amazônia Nutrição"
+ },
+ {
+  "id": "forseed",
+  "nome": "Forseed",
+  "r": 4.265
+ }
+]
